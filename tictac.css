@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    background: #090303;
+    color: antiquewhite;
+    text-transform: capitalize;
+}
+.game h1{
+    text-align: center;
+    margin: 100px 0;
+    font-size: 50px;
+    text-transform: uppercase;
+}
+.game form h2{
+    margin-bottom: 20px;
+}
+.game form{
+    padding: 20px;
+    width: 350px;
+    height: 300px;
+    margin: 50px auto;
+    text-align: center;
+    border: 2px solid antiquewhite;
+    box-shadow: 0 0 10px antiquewhite;
+}
+.game form input[type="text"]{
+    width: 250px;
+    height: 40px;
+    margin: 15px 20px;
+    padding: 10px;
+    font-size: 20px;
+    box-shadow: 0 0 10px antiquewhite;
+    outline: none;
+    background: #090303;
+    color: antiquewhite;
+}
+
+.game form a:active{
+    transform: scale(0.98);
+} 
+.game form a:hover{
+    background: #f0e6e6;
+    box-shadow: 0 0 10px antiquewhite;
+    color: black;
+}
+.game form i{
+    margin: 10px; 
+}
+.game form button{
+    border: 1px solid antiquewhite;
+    font-size: 18px;
+    margin: 10px auto;
+    background: yellow;
+    color: black;
+    padding: 10px 20px; 
+    border-radius: 30px;
+    box-shadow: 0 3px 20px antiquewhite;
+    outline: none;
+}
+.box{
+    width: 400px;
+    height: 400px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+}
+.box div{
+    border: 2px solid antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    cursor: pointer;
+}
+    .box div:hover{
+        background: yellow;
+        color: black;
+        border: 1px solid gold;
+    }
+.box div:active{
+    transform: scale(0.98);
+}
+.count{
+    width: 350px;
+    height: 160px;
+    margin: 20px auto;
+    text-align: center;
+    background: linear-gradient(to right, orange , yellow, violet);
+    padding: 10px;
+    line-height: 1.5;
+    border-radius: 30px;
+}
+.count h1{
+    margin-bottom: 3px;
+    text-decoration: underline;
+    letter-spacing:5px;
+}
+#resetBtn, #backBtn{
+    margin: 5px 10px;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    box-shadow: 0 3px 20px antiquewhite;
+    background: linear-gradient(to right, green , rgb(109, 206, 109),violet ,rgb(235, 163, 235));
+    color: black;
+    cursor: pointer;
+    position: relative;
+}
+#resetBtn:active, #backBtn:active{
+    transform: scale(0.98);
+}   
+#resetBtn:hover, #backBtn:hover{
+    background: aquamarine;
+    font-weight: bold;
+}
+#resetBtn{
+    margin-left: 20px;
+} 
+.count h1,h2 p{
+    background: linear-gradient(to right, orange , yellow, violet);
+    color: black;
+    text-shadow: 0 0 8px green;
+}
+.gamearea {
+    display: none;
+    width: 100%;
+    text-align: center;
+} 
+
+form button:hover {
+    background: black;
+    box-shadow: 0 0 10px rgb(11, 9, 6);
+    color: bisque;
+}
+.status {
+    margin-top: 5px;
+    font-size: 34px;
+    font-weight: bold;
+    font-family: roboto, sans-serif;
+    text-align: center;
+} 
+@media screen and (max-width: 768px){
+    .box{
+        width: 300px;
+        height: 300px;
+    }
+    .box div{
+        font-size: 60px;
+    }
+    .game form{
+        width: 300px;
+        height: 280px;
+    }
+    .game form input[type="text"]{
+        width: 200px;
+        height: 35px;
+        margin: 10px 15px;
+        font-size: 18px;
+    }
+    .count{
+        width: 280px;
+        height: 140px;
+    }
+    #resetBtn, #backBtn{
+        padding: 8px 15px;
+        font-size: 16px;
+    }
+    .game h2{
+        font-size: 24px;
+    }
+    
+
+}
